@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foodie - Fresh & Tasty</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#">Food<span>ie.</span></a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="cart-button" id="cartButton">🛒 Cart <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">FRESH • TASTY • DELICIOUS</p>
+        <h1>Good food.<br><span>Good mood.</span></h1>
+        <p class="hero-text">Discover delicious meals made with fresh ingredients. Your next favourite bite is just a click away!</p>
+        <a class="primary-button" href="#menu">Explore Menu</a>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=900&q=85" alt="Freshly baked pizza">
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading">
+        <p class="eyebrow">OUR MENU</p>
+        <h2>Popular dishes</h2>
+        <p>Freshly prepared and full of flavour.</p>
+      </div>
+      <div class="filters">
+        <button class="filter active" data-category="All">All</button>
+        <button class="filter" data-category="Meals">Meals</button>
+        <button class="filter" data-category="Pizza">Pizza</button>
+        <button class="filter" data-category="Drinks">Drinks</button>
+      </div>
+      <div class="food-grid" id="foodGrid"></div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div>
+        <p class="eyebrow">WHY FOODIE?</p>
+        <h2>Made with love,<br>served with happiness.</h2>
+      </div>
+      <p>We believe great food brings people together. That's why every dish is prepared with care, quality ingredients and a whole lot of passion.</p>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <p class="eyebrow">GET IN TOUCH</p>
+      <h2>Craving something tasty?</h2>
+      <p>Place your order today and make your day delicious.</p>
+      <a class="primary-button" href="mailto:hello@foodie.example">Contact Us</a>
+    </section>
+  </main>
+
+  <footer>© 2026 Foodie. Made with ♥ for food lovers.</footer>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
